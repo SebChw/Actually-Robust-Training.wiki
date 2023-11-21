@@ -15,6 +15,7 @@ to make sure every check passes
 To build documentation use our docs' makefile:
  ```sh
 $ cd docs
+$ sphinx-apidoc -o .\source\apidocs ..\art\
 $ make clean
 $ make html
  ```
